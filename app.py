@@ -620,9 +620,7 @@ def login_panel() -> None:
         user = users.get(username)
         if user and verify_password(password, user["password_hash"]):
             st.session_state["user"] = user
-            set_auth_cookie(user["name"])
-            reload_page()
-            st.stop()
+            st.rerun()
         st.error("账号或密码不正确")
 
 
@@ -648,7 +646,6 @@ def render_top_bar(user: dict) -> None:
     with col_logout:
         st.markdown('<div class="top-logout-spacer"></div>', unsafe_allow_html=True)
         if st.button("退出登录", use_container_width=True):
-            clear_auth_cookie()
             st.session_state.clear()
             st.stop()
 
@@ -1471,12 +1468,11 @@ def main() -> None:
     apply_styles()
     ensure_data_files()
     if "user" not in st.session_state:
-        if not restore_user_from_cookie():
-            login_panel()
-            return
+        login_panel()
+        return
 
     user = st.session_state["user"]
-    set_auth_cookie(user["name"])
+    #set_auth_cookie(user["name"])
     all_tasks = load_tasks()
     render_top_bar(user)
     render_new_task_panel(user, all_tasks)
