@@ -1,0 +1,79 @@
+{
+  "sunhuiying": {
+    "name": "sunhuiying",
+    "role": "管理",
+    "group": "部门",
+    "is_admin": true,
+    "password_hash": "04bbe2e2614a9ab5a15b9f13c947de0d$d6a09d717dd8be8df3b4bc705b46908e8069b655872b520588ddf0a4c220f951"
+  },
+  "liumanyi": {
+    "name": "liumanyi",
+    "role": "管理",
+    "group": "部门",
+    "is_admin": true,
+    "password_hash": "f386c285141bed507c094590537ad949$c07a41cac2ad6e3568d3c9ac55949b6e134aa8e2096410b8cda64583fb0bf727"
+  },
+  "wujianhui": {
+    "name": "wujianhui",
+    "role": "策划",
+    "group": "策划组",
+    "is_admin": false,
+    "password_hash": "d6f144db1cb3b97805c3ac31dfff6278$6c4a9ad8ef70a6652fd2849a9196ccd5a43ec121a2c68f436c7410c77a48ba40"
+  },
+  "wangpingping": {
+    "name": "wangpingping",
+    "role": "管理",
+    "group": "部门",
+    "is_admin": true,
+    "password_hash": "f42681cef97302dc1ca840e7b9d21174$dabbd95fc804c0beb8ed68655371513b10f91a56ca2750fcae835881036ddceb"
+  },
+  "shengkaidi": {
+    "name": "shengkaidi",
+    "role": "编辑",
+    "group": "编辑组",
+    "is_admin": false,
+    "password_hash": "756bf1e8ce0ec6a770b09a00086fa464$7db28177e9ab2c0be5756acc25085ac3bceb7ff46424f13a78183d1f0f52ab82"
+  },
+  "houxinyu": {
+    "name": "houxinyu",
+    "role": "设计",
+    "group": "设计组",
+    "is_admin": false,
+    "password_hash": "6982968f2f1f001f0325d5dd8c053702$96204fb2064565793ee02fc46970c5a9e3d452efd282f174524e365d93152cb5"
+  },
+  "zhenglinxia": {
+    "name": "zhenglinxia",
+    "role": "设计",
+    "group": "设计组",
+    "is_admin": false,
+    "password_hash": "36c0be949a66efbf9145052f45d0b61a$e048385e0a82951ef9d7c955d24d876625c8e33ee365547c4951370b5680a3c3"
+  },
+  "suxue": {
+    "name": "suxue",
+    "role": "设计",
+    "group": "设计组",
+    "is_admin": false,
+    "password_hash": "830a71aedd20bff7b32c7b376af70463$b4a9a57b7ff58cabc5606b3c44e1371389046af2ab98875f9d7fe35c22db8ac5"
+  },
+  "oupeiying": {
+    "name": "oupeiying",
+    "role": "策划",
+    "group": "策划组",
+    "is_admin": false,
+    "password_hash": "eab55b5824eade1369345f337a286919$471709bccefc32dc00fc9e95827b9d52b15954ffbcdd008fed29b2d461e4588e"
+  },
+  "dengxingbiao": {
+    "name": "dengxingbiao",
+    "role": "设计",
+    "group": "设计组",
+    "is_admin": false,
+    "password_hash": "9b3bba02784c6f972e4d89e82cb6665a$de041d50715cf4245cbe681c8b4a486a9b1efa4107ba692f3b5d578a5af0ea05"
+  },
+  "lishuai": {
+    "name": "lishuai",
+    "role": "管理",
+    "group": "部门",
+    "is_admin": true,
+    "password_hash": "04b38aa20efd5e45935bdd40b18230ba$47d2c377da563814f6ffa99180269b9e2400e0aa7c3537c610d7c1d26a2516d9"
+  }
+}
